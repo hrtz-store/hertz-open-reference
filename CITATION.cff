@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "If you use these technical sheets or datasets, please cite HERTZ as below."
+title: "HERTZ Open Technical Reference"
+type: dataset
+authors:
+  - name: "HERTZ"
+    website: "https://hrtz.store"
+url: "https://hrtz.store/instructions/"
+repository-code: "https://github.com/hrtz-store/hertz-open-reference"
+license: "CC-BY-4.0"
+date-released: "2026-12-17"
