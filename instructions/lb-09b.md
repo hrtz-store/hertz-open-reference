@@ -1,7 +1,7 @@
 # LB-09B — HERTZ LACTIS LB-09B HOP SOUR
 
 - **Source:** https://hrtz.store/instructions/lb09b
-- **Retrieved:** 2026-12-17
+- **Retrieved:** 2026-12-18
 - **License:** CC BY 4.0 — attribution "HERTZ, https://hrtz.store"
 
 ## Parameters / Параметры

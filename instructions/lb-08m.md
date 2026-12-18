@@ -1,7 +1,7 @@
 # LB-08M — HERTZ LACTIS LB-08M GRAIN COMPLEX
 
 - **Source:** https://hrtz.store/instructions/lb08m
-- **Retrieved:** 2026-12-17
+- **Retrieved:** 2026-12-18
 - **License:** CC BY 4.0 — attribution "HERTZ, https://hrtz.store"
 
 ## Parameters / Параметры

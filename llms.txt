@@ -4,7 +4,7 @@
 
 - Source: https://hrtz.store/instructions/
 - License: CC BY 4.0 (Attribution required: HERTZ, https://hrtz.store)
-- Retrieved: 2026-12-17
+- Retrieved: 2026-12-18
 - Total sheets: 156
 
 ## Machine-readable datasets

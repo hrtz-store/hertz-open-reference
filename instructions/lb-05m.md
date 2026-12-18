@@ -1,7 +1,7 @@
 # LB-05M — HERTZ LACTIS LB-05M GRAIN CLEAN
 
 - **Source:** https://hrtz.store/instructions/lb05m
-- **Retrieved:** 2026-12-17
+- **Retrieved:** 2026-12-18
 - **License:** CC BY 4.0 — attribution "HERTZ, https://hrtz.store"
 
 ## Parameters / Параметры

@@ -2,7 +2,7 @@
 
 Open dataset and Markdown reference of technological instruction sheets for **HERTZ** food enzymes, yeasts, acidifiers, clarifying agents, and processing aids.
 
-- **Sheets included:** 156 active products (retrieved 2026-12-17)
+- **Sheets included:** 156 active products (retrieved 2026-12-18)
 - **Parameters covered:** working dosage, calculation basis, process stage, raw material, temperature regimes (including two-stage schedules), working pH, contact time, step-by-step procedure, critical conditions, result control, and FAQ
 - **Formats:** individual Markdown files (`instructions/*.md`), unified JSON (`data/instructions.json`), CSV (`data/instructions.csv`), and `llms.txt`
 - **Official source:** [https://hrtz.store/instructions/](https://hrtz.store/instructions/)
@@ -11,7 +11,7 @@ Open dataset and Markdown reference of technological instruction sheets for **HE
 ### How to cite
 
 ```text
-HERTZ. HERTZ Open Technical Reference (156 technical instruction sheets). Retrieved 2026-12-17 from https://hrtz.store/instructions/. Licensed under CC BY 4.0.
+HERTZ. HERTZ Open Technical Reference (156 technical instruction sheets). Retrieved 2026-12-18 from https://hrtz.store/instructions/. Licensed under CC BY 4.0.
 ```
 
 ---
@@ -20,7 +20,7 @@ HERTZ. HERTZ Open Technical Reference (156 technical instruction sheets). Retrie
 
 Открытые технологические карты пищевых ферментов, дрожжей, осветлителей, регуляторов кислотности и вспомогательных средств **HERTZ**: рабочие дозировки, температурные режимы, pH, время контакта, порядок применения, критические условия и контроль результата.
 
-- **Количество карт:** 156 действующих позиций (срез от 2026-12-17)
+- **Количество карт:** 156 действующих позиций (срез от 2026-12-18)
 - **Форматы:** отдельные Markdown-карты (`instructions/*.md`), единый JSON (`data/instructions.json`), таблица CSV (`data/instructions.csv`), оглавление для ИИ (`llms.txt`)
 - **Первоисточник:** [https://hrtz.store/instructions/](https://hrtz.store/instructions/)
 - **Лицензия:** [CC BY 4.0](LICENSE) — свободное использование при обязательной ссылке на первоисточник `HERTZ, https://hrtz.store`
@@ -86,7 +86,7 @@ HERTZ. HERTZ Open Technical Reference (156 technical instruction sheets). Retrie
 | EN-07 | HERTZ ENZYM EN-07 ACID PROTEASE | Белковая пауза и открытие зерновой матрицы | 0,05-0,30 г/кг сырья | 45-55 °C; pH 3,8-5,2 | [instructions/en-07.md](instructions/en-07.md) | [hrtz.store](https://hrtz.store/instructions/en07) |
 | EN-08 | HERTZ ENZYM EN-08 PRESS | Ферментативная мацерация перед прессованием | 0,01-0,15 г/кг сырья | 20-40 °C; pH 3,0-5,0 | [instructions/en-08.md](instructions/en-08.md) | [hrtz.store](https://hrtz.store/instructions/en08) |
 | EN-09 | HERTZ ENZYM EN-09 CLEAR | Глубокое разжижение пюре и плотной мезги | 0,05-0,50 г/кг сырья | 20-45 °C; pH 3,0-5,0 | [instructions/en-09.md](instructions/en-09.md) | [hrtz.store](https://hrtz.store/instructions/en09) |
-| EN-10 | HERTZ ENZYM EN-10 MACERA | Ароматическая мацерация | 0,06-0,10 г/кг сырья | 15-35 °C; pH 3,0-5,0 | [instructions/en-10.md](instructions/en-10.md) | [hrtz.store](https://hrtz.store/instructions/en10) |
+| EN-10 | HERTZ ENZYM EN-10 MACERA | Ароматическая мацерация | 0,01–0,15 г/кг сырья | 15-35 °C; pH 3,0-5,0 | [instructions/en-10.md](instructions/en-10.md) | [hrtz.store](https://hrtz.store/instructions/en10) |
 | EN-11 | HERTZ ENZYM EN-11 INVERT | Инверсия сахарного сиропа | 0,2-1,0 г/кг сахарозы | 45-55 °C; pH 4,0-5,0 | [instructions/en-11.md](instructions/en-11.md) | [hrtz.store](https://hrtz.store/instructions/en11) |
 | EN-12 | HERTZ ENZYM EN-12 MOLASSES | Ферментативная подготовка мелассы | 0,3-0,8 г/кг мелассы | 40-55 °C; pH 4,0-5,5 | [instructions/en-12.md](instructions/en-12.md) | [hrtz.store](https://hrtz.store/instructions/en12) |
 | EN-13 | HERTZ ENZYM EN-13 FRUIT CONCENTRATE | Разжижение восстановленного концентрата | 0,15-0,50 г/кг восстановленного сырья | 35-50 °C; pH 3,0-5,0 | [instructions/en-13.md](instructions/en-13.md) | [hrtz.store](https://hrtz.store/instructions/en13) |
