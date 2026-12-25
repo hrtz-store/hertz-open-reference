@@ -1,7 +1,7 @@
 # LB-02F — HERTZ LACTIS LB-02F FRUIT CREAM
 
 - **Source:** https://hrtz.store/instructions/lb02f
-- **Retrieved:** 2026-12-18
+- **Retrieved:** 2026-12-25
 - **License:** CC BY 4.0 — attribution "HERTZ, https://hrtz.store"
 
 ## Parameters / Параметры

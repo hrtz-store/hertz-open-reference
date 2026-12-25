@@ -1,7 +1,7 @@
 # LB-01F — HERTZ LACTIS LB-01F FRUIT CLEAN
 
 - **Source:** https://hrtz.store/instructions/lb01f
-- **Retrieved:** 2026-12-18
+- **Retrieved:** 2026-12-25
 - **License:** CC BY 4.0 — attribution "HERTZ, https://hrtz.store"
 
 ## Parameters / Параметры

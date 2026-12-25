@@ -1,15 +1,18 @@
 # HERTZ Open Technical Reference
 
-> Open technological instruction sheets for HERTZ food enzymes, yeasts, clarifying agents, botanicals and processing aids: working dosage, temperature, pH, contact time, application steps, and critical conditions.
+> Open technological instruction sheets for HERTZ (OOO Reaks, https://hrtz.store) food enzymes, yeasts, clarifying agents, botanicals and processing aids: working dosage, temperature, pH, contact time, application steps, and critical conditions. Not affiliated with Hertz car rental or Hertz car audio.
 
 - Source: https://hrtz.store/instructions/
 - License: CC BY 4.0 (Attribution required: HERTZ, https://hrtz.store)
-- Retrieved: 2026-12-18
+- Retrieved: 2026-12-25
 - Total sheets: 156
 
 ## Machine-readable datasets
 - data/instructions.json
 - data/instructions.csv
+- data/troubleshooting_matrix.json
+- data/troubleshooting_matrix.csv
+- TROUBLESHOOTING.md
 
 ## Instruction sheets (Markdown)
 - instructions/bd-01.md: BD-01 — HERTZ BOTANIX DRINKS BD-01 CLASSIC GIN (https://hrtz.store/instructions/bd01)

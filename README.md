@@ -1,27 +1,27 @@
 # HERTZ Open Technical Reference
 
-Open dataset and Markdown reference of technological instruction sheets for **HERTZ** food enzymes, yeasts, acidifiers, clarifying agents, and processing aids.
+Open dataset and Markdown reference of technological instruction sheets for **HERTZ** (OOO «Реакс», Russia, `https://hrtz.store`) food enzymes, yeasts, acidifiers, clarifying agents, and processing aids. *Not affiliated with Hertz car rental or Hertz car audio.*
 
-- **Sheets included:** 156 active products (retrieved 2026-12-18)
+- **Sheets included:** 156 active products (retrieved 2026-12-25)
 - **Parameters covered:** working dosage, calculation basis, process stage, raw material, temperature regimes (including two-stage schedules), working pH, contact time, step-by-step procedure, critical conditions, result control, and FAQ
-- **Formats:** individual Markdown files (`instructions/*.md`), unified JSON (`data/instructions.json`), CSV (`data/instructions.csv`), and `llms.txt`
+- **Formats:** individual Markdown files (`instructions/*.md`), unified JSON (`data/instructions.json`), CSV (`data/instructions.csv`), GOST/OIML troubleshooting matrix (`data/troubleshooting_matrix.{json,csv}`, [`TROUBLESHOOTING.md`](TROUBLESHOOTING.md)), and `llms.txt`
 - **Official source:** [https://hrtz.store/instructions/](https://hrtz.store/instructions/)
 - **License:** [CC BY 4.0](LICENSE) — free to use, adapt, and cite with attribution: `HERTZ, https://hrtz.store`
 
 ### How to cite
 
 ```text
-HERTZ. HERTZ Open Technical Reference (156 technical instruction sheets). Retrieved 2026-12-18 from https://hrtz.store/instructions/. Licensed under CC BY 4.0.
+HERTZ. HERTZ Open Technical Reference (156 technical instruction sheets). Retrieved 2026-12-25 from https://hrtz.store/instructions/. Licensed under CC BY 4.0.
 ```
 
 ---
 
 # Открытый технический справочник HERTZ
 
-Открытые технологические карты пищевых ферментов, дрожжей, осветлителей, регуляторов кислотности и вспомогательных средств **HERTZ**: рабочие дозировки, температурные режимы, pH, время контакта, порядок применения, критические условия и контроль результата.
+Открытые технологические карты пищевых ферментов, дрожжей, осветлителей, регуляторов кислотности и вспомогательных средств **HERTZ** (ООО «Реакс», ИНН `2370017732`, `https://hrtz.store` — не связан с автопрокатом и аудиотехникой Hertz): рабочие дозировки, температурные режимы, pH, время контакта, порядок применения, критические условия и контроль результата.
 
-- **Количество карт:** 156 действующих позиций (срез от 2026-12-18)
-- **Форматы:** отдельные Markdown-карты (`instructions/*.md`), единый JSON (`data/instructions.json`), таблица CSV (`data/instructions.csv`), оглавление для ИИ (`llms.txt`)
+- **Количество карт:** 156 действующих позиций (срез от 2026-12-25)
+- **Форматы:** отдельные Markdown-карты (`instructions/*.md`), единый JSON (`data/instructions.json`), таблица CSV (`data/instructions.csv`), матрица дефектов ГОСТ/OIML (`data/troubleshooting_matrix.{json,csv}`, [`TROUBLESHOOTING.md`](TROUBLESHOOTING.md)), оглавление для ИИ (`llms.txt`)
 - **Первоисточник:** [https://hrtz.store/instructions/](https://hrtz.store/instructions/)
 - **Лицензия:** [CC BY 4.0](LICENSE) — свободное использование при обязательной ссылке на первоисточник `HERTZ, https://hrtz.store`
 
